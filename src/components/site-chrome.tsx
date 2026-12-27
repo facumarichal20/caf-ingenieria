@@ -15,9 +15,6 @@ const NAV_PRINCIPAL = [
 const NAV_MAS = [
   { href: "/plantel", label: "Plantel" },
   { href: "/club", label: "El club" },
-  { href: "/apoyos", label: "Apoyos" },
-  { href: "/mi-equipo", label: "Mi equipo" },
-  { href: "/dirigencia", label: "Dirigencia" },
 ];
 
 function EnlacesPrincipales() {
