@@ -53,7 +53,7 @@ export default function Inicio() {
         </div>
       </section>
 
-      <Seccion kicker="CAF" titulo="Palmarés"><Palmares soloTitulos /></Seccion>
+      <Seccion kicker="CAF" titulo="Palmarés"><Palmares /></Seccion>
 
       <Seccion kicker="2026" titulo="La última temporada" accion={<Link className="text-sm text-accent hover:underline" href="/temporada/2026">Temporada completa</Link>}>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">

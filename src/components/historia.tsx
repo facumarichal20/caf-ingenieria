@@ -17,8 +17,8 @@ const LOGROS = [
   { anio: 2025, titulo: "Semifinal Copa Oro", detalle: "Eliminó a ISEF y le ganó la ida 3-1 a Contadores", medalla: null },
 ];
 
-export function Palmares({ soloTitulos = false }: { soloTitulos?: boolean }) {
-  const logros = soloTitulos ? LOGROS.filter((l) => l.medalla === "plata") : LOGROS;
+export function Palmares() {
+  const logros = LOGROS.filter((l) => l.anio === 2020 && l.titulo === "Copa de Plata");
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {logros.map((l) => {
