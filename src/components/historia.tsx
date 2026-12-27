@@ -18,7 +18,7 @@ const LOGROS = [
 ];
 
 export function Palmares() {
-  const logros = LOGROS.filter((l) => l.anio === 2020 && l.titulo === "Copa de Plata");
+  const logros = LOGROS.filter((l) => l.titulo === "Copa de Plata");
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {logros.map((l) => {
