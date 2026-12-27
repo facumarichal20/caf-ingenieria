@@ -19,12 +19,12 @@
         "local": "PSICOLOGIA",
         "visitante": "EMA",
         "ida": [
-          3,
-          1
-        ],
-        "vuelta": [
           2,
           0
+        ],
+        "vuelta": [
+          1,
+          3
         ],
         "pasa": "EMA",
         "nota": "EMA avanzó por penales 7-6"
