@@ -1,5 +1,6 @@
 import { metadataPagina } from "@/lib/metadata";
 import clsx from "clsx";
+import { Copas2026 } from "@/components/copas";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Marcador, Seccion, StatTile, TablaPosiciones } from "@/components/stats-ui";
@@ -173,6 +174,9 @@ export default async function TemporadaPage({ params }: { params: Promise<{ anio
           </ul>
         </Seccion>
       )}
+
+      {anio === 2026 && <Copas2026 />}
+
 
       {campeones.length > 0 && (
         <Seccion kicker={String(anio)} titulo="Campeones">

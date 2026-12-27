@@ -1,0 +1,226 @@
+{
+  "oro": {
+    "cuartos": [
+      {
+        "local": "ISEF",
+        "visitante": "IPA",
+        "ida": [
+          1,
+          0
+        ],
+        "vuelta": [
+          2,
+          1
+        ],
+        "pasa": null,
+        "nota": "Los dos quedaron eliminados"
+      },
+      {
+        "local": "PSICOLOGIA",
+        "visitante": "EMA",
+        "ida": [
+          2,
+          0
+        ],
+        "vuelta": [
+          1,
+          3
+        ],
+        "pasa": "EMA",
+        "nota": "EMA avanzó por penales 7-6"
+      },
+      {
+        "local": "MEDICINA",
+        "visitante": "INGENIERIA",
+        "ida": [
+          0,
+          1
+        ],
+        "vuelta": [
+          2,
+          0
+        ],
+        "pasa": "MEDICINA"
+      },
+      {
+        "local": "SOCIALES",
+        "visitante": "CONTADORES",
+        "ida": [
+          1,
+          0
+        ],
+        "vuelta": [
+          0,
+          1
+        ],
+        "pasa": "SOCIALES",
+        "nota": "Penales 4-3"
+      }
+    ],
+    "semifinales": [
+      {
+        "local": "MEDICINA",
+        "visitante": "SOCIALES",
+        "ida": [
+          2,
+          1
+        ],
+        "vuelta": [
+          2,
+          1
+        ],
+        "pasa": "MEDICINA"
+      }
+    ],
+    "pasoDirecto": "EMA pasó directo a la final: su rival salía de ISEF–IPA, y los dos quedaron eliminados.",
+    "final": {
+      "local": "EMA",
+      "visitante": "MEDICINA",
+      "marcador": [
+        2,
+        1
+      ],
+      "fecha": "5/12"
+    }
+  },
+  "plata": {
+    "fechas": [
+      {
+        "nro": 1,
+        "fecha": "3/10",
+        "libre": "CIENCIAS",
+        "partidos": [
+          [
+            "QUIMICA",
+            2,
+            1,
+            "FIC"
+          ],
+          [
+            "DERECHO",
+            1,
+            2,
+            "NUTRICION"
+          ]
+        ]
+      },
+      {
+        "nro": 2,
+        "fecha": "17/10",
+        "libre": "FIC",
+        "partidos": [
+          [
+            "QUIMICA",
+            3,
+            4,
+            "DERECHO"
+          ],
+          [
+            "CIENCIAS",
+            0,
+            3,
+            "NUTRICION"
+          ]
+        ]
+      },
+      {
+        "nro": 3,
+        "fecha": "24/10",
+        "libre": "QUIMICA",
+        "partidos": [
+          [
+            "DERECHO",
+            1,
+            1,
+            "CIENCIAS"
+          ],
+          [
+            "NUTRICION",
+            1,
+            1,
+            "FIC"
+          ]
+        ]
+      },
+      {
+        "nro": 4,
+        "fecha": "7/11",
+        "libre": "NUTRICION",
+        "partidos": [
+          [
+            "QUIMICA",
+            1,
+            1,
+            "CIENCIAS"
+          ],
+          [
+            "DERECHO",
+            4,
+            2,
+            "FIC"
+          ]
+        ]
+      },
+      {
+        "nro": 5,
+        "fecha": "14/11",
+        "libre": "DERECHO",
+        "partidos": [
+          [
+            "QUIMICA",
+            null,
+            null,
+            "NUTRICION"
+          ],
+          [
+            "CIENCIAS",
+            null,
+            null,
+            "FIC"
+          ]
+        ]
+      }
+    ],
+    "tabla": [
+      [
+        "NUTRICION",
+        10,
+        6,
+        9
+      ],
+      [
+        "DERECHO",
+        7,
+        2,
+        10
+      ],
+      [
+        "CIENCIAS",
+        5,
+        -2,
+        4
+      ],
+      [
+        "QUIMICA",
+        4,
+        -2,
+        7
+      ],
+      [
+        "FIC",
+        1,
+        -4,
+        5
+      ]
+    ],
+    "final": {
+      "local": "NUTRICION",
+      "visitante": "DERECHO",
+      "marcador": [
+        0,
+        3
+      ],
+      "fecha": "5/12"
+    }
+  }
+}

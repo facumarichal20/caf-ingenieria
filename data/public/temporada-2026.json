@@ -355,7 +355,7 @@
       "local": "PSICOLOGIA",
       "visitante": "EMA",
       "goles_local": 2,
-      "goles_visitante": 4
+      "goles_visitante": 0
     },
     {
       "competencia": "fase-regular",
@@ -1180,8 +1180,8 @@
       "cancha": null,
       "local": "EMA",
       "visitante": "PSICOLOGIA",
-      "goles_local": 2,
-      "goles_visitante": 0,
+      "goles_local": 3,
+      "goles_visitante": 1,
       "penales": null
     },
     {
@@ -1809,11 +1809,11 @@
     },
     {
       "competencia": "copa-oro",
-      "equipo": null
+      "equipo": "EMA"
     },
     {
       "competencia": "copa-plata",
-      "equipo": null
+      "equipo": "DERECHO"
     }
   ],
   "completitud": "completa"
