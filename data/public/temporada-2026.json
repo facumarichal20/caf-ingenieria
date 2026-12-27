@@ -1809,11 +1809,11 @@
     },
     {
       "competencia": "copa-oro",
-      "equipo": null
+      "equipo": "EMA"
     },
     {
       "competencia": "copa-plata",
-      "equipo": null
+      "equipo": "DERECHO"
     }
   ],
   "completitud": "completa"

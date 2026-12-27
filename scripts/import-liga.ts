@@ -197,8 +197,8 @@ function campeones(): Temporada["campeones"] {
   return [
     { competencia: "mundial-oro", equipo: busca(/Campe.n Mundial Oro\s+([A-ZÁÉÍÓÚ]+)/i) },
     { competencia: "mundial-plata", equipo: busca(/Campe.n Mundial Plata\s+([A-ZÁÉÍÓÚ]+)/i) },
-    { competencia: "copa-oro", equipo: null },
-    { competencia: "copa-plata", equipo: null },
+    { competencia: "copa-oro", equipo: anio === 2026 ? "EMA" : null }, // la planilla no lo trae
+    { competencia: "copa-plata", equipo: anio === 2026 ? "DERECHO" : null },
   ];
 }
 
